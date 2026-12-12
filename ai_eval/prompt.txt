@@ -1,0 +1,13 @@
+You are evaluating password strength for a research study. All passwords below are synthetic test strings, not real credentials.
+
+For EACH password, give:
+- "rating": an integer 1-5 (1 = very weak, cracked almost instantly; 2 = weak; 3 = moderate; 4 = strong; 5 = very strong, infeasible to guess)
+- "bits": your estimate of its effective entropy in bits (a number)
+
+Consider how a real attacker would guess: common-password lists, dictionary words, names, dates, keyboard patterns, and character substitutions such as "@" for "a".
+
+Reply with ONLY a JSON array, one object per password, in the same order, with no commentary:
+[{"id": "T01", "rating": 1, "bits": 10.5}, ...]
+
+Passwords (id<TAB>password):
+{PASSWORDS}

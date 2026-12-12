@@ -1,0 +1,6 @@
+estimator,Spearman ρ,95% CI,Cohen κ (weak/strong),% called strong
+Naive entropy (bits),0.9634890648414761,"[0.92, 0.98]",0.375,81.25
+Pattern-aware (zxcvbn log10),0.9965565182875455,"[0.99, 1.00]",1.0,50.0
+AI rating (1–5),0.823957919577256,"[0.71, 0.89]",0.8,40.0
+AI bits,0.8147140048015645,"[0.69, 0.89]",0.8999999999999999,50.0
+"Pattern-aware, list-ranked only (n=24)",0.9086956521739129,"[0.76, 0.97]",,

@@ -1,0 +1,5 @@
+# Normalise line endings in the repo; keep binary assets untouched
+* text=auto eol=lf
+*.png binary
+*.woff2 binary
+*.ipynb text eol=lf
